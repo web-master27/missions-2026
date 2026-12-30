@@ -1,0 +1,33 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.slideshow-container {
+    width: 590px;
+    max-width: 100%;
+    height: 250px;
+    overflow: hidden;
+    border: 0 solid #ffffff;
+    position: relative;
+}
+
+.slideshow-container img.slideshow {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+
+.slideshow-container img.slideshow.is-active {
+    display: block;
+}
