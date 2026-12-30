@@ -13,10 +13,9 @@ body {
 }
 
 .slideshow-container {
-    width: 3901px;
+    width: 590px;
     max-width: 100%;
-    aspect-ratio: 3901 / 1652;
-    height: auto;
+    height: 250px;
     overflow: hidden;
     border: 0 solid #ffffff;
     position: relative;
@@ -25,7 +24,7 @@ body {
 .slideshow-container img.slideshow {
     width: 100%;
     height: 100%;
-    object-fit: center;
+    object-fit: cover;
     display: none;
 }
 
